@@ -42,10 +42,10 @@
                  <img src="portfolio-images/cstackpic2.jpg" alt="Edafe Williams Ogege" class="profile-pic">
             </div>
             <div class="about-text">
-                <p>Hey, I'm <span class="highlight">Edafe Ogege</span> — a senior at San Francisco State University, finishing up my B.S. in Computer Science. Over the course of this degree, I've grown in knowledge, skill, reasoning, and — somewhere along the way — a bit of joy. I've learned, I've taught others, and I'm still looking forward to everything left to learn.</p>
-                <p>I don't think of myself as special, but I do think of myself as a <span class="highlight">problem-solver</span>, and that's the thing that's kept me going through the tougher stretches of this major — the ones where the outcome didn't look guaranteed. I keep coming back to the same reason: I can, in some real way, help people. That's exactly why I built <span class="highlight">EyeFoundYou</span> — to bring someone a little closer to a lost item, and to the person looking for it.</p>
-                <p>Lately, I've found myself especially drawn to the <span class="highlight">database and infrastructure</span> side of building things — designing schemas, thinking through how data relates to itself, and keeping systems running once real people depend on them. It's less flashy than the frontend, but it's where a lot of my curiosity lives these days.</p>
-                <p>So — welcome, and thanks for reading this far. I hope it's given you a little insight into who I am. And if it has, I hope you'll give me a chance — maybe you'll find there's something a little <span class="highlight">special</span> here too.</p>
+                <p>Hey, I'm <span class="highlight">Edafe Ogege</span>, a senior at San Francisco State University finishing up my B.S. in Computer Science. Over the course of this degree, I've grown in knowledge, skill, reasoning, and, somewhere along the way, a bit of joy. I've learned, I've taught others, and I'm still looking forward to everything left to learn.</p>
+                <p>I don't think of myself as special, but I do think of myself as a <span class="highlight">problem-solver</span>, and that's the thing that's kept me going through the tougher stretches of this major, the ones where the outcome didn't look guaranteed. I keep coming back to the same reason: I can, in some real way, help people. That's exactly why I built <span class="highlight">EyeFoundYou</span>: to bring someone a little closer to a lost item, and to the person looking for it.</p>
+                <p>Lately, I've found myself especially drawn to the <span class="highlight">database and infrastructure</span> side of building things: designing schemas, thinking through how data relates to itself, and keeping systems running once real people depend on them. It's less flashy than the frontend, but it's where a lot of my curiosity lives these days.</p>
+                <p>So, welcome, and thanks for reading this far. I hope it's given you a little insight into who I am. And if it has, I hope you'll give me a chance. Maybe you'll find there's something a little <span class="highlight">special</span> here too.</p>
 
                 <div class="hobbies-section">
                     <h2>Hobbies</h2>
@@ -150,6 +150,7 @@
                         <span class="skill-tag">JWT Auth</span>
                         <span class="skill-tag">Google OAuth</span>
                         <span class="skill-tag">Cloudinary</span>
+                        <span class="skill-tag">Resend (Email API)</span>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -179,6 +180,7 @@
                         <span class="skill-tag">CI/CD (auto-deploy)</span>
                         <span class="skill-tag">Google Maps/Places API</span>
                         <span class="skill-tag">Geolocation API</span>
+                        <span class="skill-tag">Geocoding API</span>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -213,18 +215,19 @@
                         <ul class="experience-list">
                             <li>
                                 <span class="date-range">JANUARY 2026 - PRESENT</span>
-                                <h3>Founder & Full-Stack Developer — EyeFoundYou</h3>
+                                <h3>Founder & Full-Stack Developer, EyeFoundYou</h3>
                                 <ul>
                                     <li>Architected and shipped a full-stack production lost & found platform (<strong>eyefoundyou.com</strong>) end-to-end: React frontend, Node/Express backend, PostgreSQL database, JWT/Google OAuth authentication.</li>
-                                    <li>Designed a relational PostgreSQL schema enforcing business rules at the database layer via CHECK constraints, composite UNIQUE constraints, and multi-step SQL transactions — e.g., approving a claim atomically rejects competing claims, updates item status, and opens a chat in a single all-or-nothing operation.</li>
-                                    <li>Implemented secure authentication with JWT and Google OAuth (@react-oauth/google, google-auth-library), and built an image upload pipeline with Multer + Cloudinary supporting item and claim-proof photos. Including a heuristic .edu verification system accounting for schools that back student accounts with Microsoft/Office 365 instead of Google Workspace.</li>
-                                    <li>Owned the entire deployment lifecycle — custom domain/DNS, CI/CD on Vercel and Railway, and direct production database management via <strong>psql</strong>.</li>
+                                    <li>Designed a relational PostgreSQL schema enforcing business rules at the database layer via CHECK constraints, composite UNIQUE constraints, and multi-step SQL transactions. For example, approving a claim atomically rejects competing claims, updates item status, and opens a chat in a single all-or-nothing operation.</li>
+                                    <li>Implemented secure authentication with JWT and Google OAuth (@react-oauth/google, google-auth-library), and built an image upload pipeline with Multer + Cloudinary supporting item and claim-proof photos, including a heuristic .edu verification system accounting for schools that back student accounts with Microsoft/Office 365 instead of Google Workspace.</li>
+                                    <li>Owned the entire deployment lifecycle: custom domain/DNS, CI/CD on Vercel and Railway, and direct production database management via <strong>psql</strong>.</li>
                                     <li>Identified a gap where the claim lifecycle never transitioned items to a resolved state, then designed and shipped a two-party resolution flow with mutual ratings/testimonials, an UPSERT-based resubmission pattern, and a growth-attribution system for QR/flier campaigns.</li>
+                                    <li>Integrated transactional email (Resend) and a server-side geocoding fallback using a fire-and-forget pattern, then diagnosed a full-app crash to an unhandled API response shape and added a top-level error boundary so a single page failure can't take down the whole app.</li>
                                 </ul>
                             </li>
                             <li>
                                 <span class="date-range">OCT 2022 - PRESENT</span>
-                                <h3>Academic and Student Support Services — Tutor/Mentor/TA (Volunteer)</h3>
+                                <h3>Academic and Student Support Services, Tutor/Mentor/TA (Volunteer)</h3>
                                 <ul>
                                     <li>Assisted 10+ students with <strong>note-taking</strong> difficulties at the Disability Program Resource Center (DPRC), implementing specialized strategies to improve their academic performance.</li>
                                     <li>Tutored <strong>60+ students</strong> in <strong>Data Structures</strong>, <strong>Object-Oriented Programming (Java)</strong>, and <strong>Calculus</strong>, achieving an average grade improvement of <strong>75%</strong> across all subjects.</li>
@@ -236,7 +239,7 @@
                             
                             <li>
                                 <span class="date-range">SEPT 2022 - MAY 2023</span>
-                                <h3>Industrial Design Assistant - Robotics</h3>
+                                <h3>Industrial Design Assistant, Robotics</h3>
                                 <ul>
                                     <li>Engineered and led a team of <strong>3 members</strong> in developing an automated industrial robotic assistant, improving project efficiency by <strong>70%</strong> in heavy machine production.</li>
                                 </ul>
@@ -277,7 +280,7 @@
                 <div class="project-image eyefoundyou"></div>
                 <div class="project-content">
                     <span class="featured-badge">Featured &middot; Live in Production</span>
-                    <h3>EyeFoundYou — Full-Stack Lost & Found Platform</h3>
+                    <h3>EyeFoundYou: Full-Stack Lost & Found Platform</h3>
                     <p>A global lost &amp; found web app connecting finders and claimants through a verified proof-of-ownership workflow that auto-opens a chat to coordinate physical returns. Live in production with real users.</p>
                     <p><a href="https://eyefoundyou.com" target="_blank" class="live-link">🌐 Visit eyefoundyou.com</a></p>
                     <div class="project-tags">
@@ -326,7 +329,7 @@
                 <div class="project-image photogallery"></div>
                 <div class="project-content">
                     <h3>PhotoGallery</h3>
-                    <p>Turning my passion for nature photography into a personalized gallery solution—giving photography lovers a beautiful way to organize and showcase their captured moments.</p>
+                    <p>Turning my passion for nature photography into a personalized gallery solution, giving photography lovers a beautiful way to organize and showcase their captured moments.</p>
                     <p><a href="https://ed-will20.github.io/Photography_Gallery/" target="_blank" class="project-link">🖼️ View Gallery</a></p>
                     <div class="project-tags">
                         <span class="project-tag">HTML5 & CSS3</span>
@@ -341,7 +344,7 @@
                 <div class="project-image canyon"></div>
                 <div class="project-content">
                     <h3>My Writing</h3>
-                    <p>Writing is where my true voice emerges—direct, expressive, and heart-seeking. I'm not chasing perfection, just passionate about the power of words to connect and inspire.</p>
+                    <p>Writing is where my true voice emerges: direct, expressive, and heart-seeking. I'm not chasing perfection, just passionate about the power of words to connect and inspire.</p>
                     <p><a href="https://medium.com/@ogegeedafe123" target="_blank" class="project-link"> ✍🏿📝View My Medium Page</a></p>
                     <div class="project-tags">
                         <span class="project-tag">Writing</span>
@@ -422,7 +425,7 @@
     <div id="eyefoundyou-project" class="modal">
         <div class="modal-content">
             <span class="close" onclick="closeModal('eyefoundyou-project')">&times;</span>
-            <h2>EyeFoundYou — Full-Stack Lost & Found Platform</h2>
+            <h2>EyeFoundYou: Full-Stack Lost & Found Platform</h2>
             <p>A global lost &amp; found web app live at <strong>eyefoundyou.com</strong>. Finders post items they've found; claimants submit proof of ownership to claim them. Once a finder approves a claim, the app auto-opens a private chat so both sides can coordinate the physical return. The same underlying claim/approve/chat flow is reused for lost-item posts too.</p>
 
             <div class="modal-gallery">
@@ -449,23 +452,26 @@
                 <li>Verified proof-of-ownership claim workflow with approve/reject logic and image evidence.</li>
                 <li>Auto-generated private chat between finder and claimant upon claim approval.</li>
                 <li>Secure authentication via JWT and Google OAuth.</li>
-                <li>Full mobile-responsive redesign — hamburger navigation, bottom-sheet modals, touch-optimized tap targets.</li>
+                <li>Full mobile-responsive redesign, including hamburger navigation, bottom-sheet modals, and touch-optimized tap targets.</li>
                 <li>Dedicated About, Contact, and Footer pages, plus a working contact form.</li>
                 <li>Print-ready launch flyer with an embedded QR code for in-person outreach.</li>
             </ul>
 
             <p><strong>Engineering & Infrastructure:</strong></p>
             <ul>
-                <li>Used SQL transactions and composite UNIQUE/CHECK constraints so approving a claim atomically rejects all competing claims, updates item status, and opens a chat — all-or-nothing, with proper rollback on failure.</li>
-                <li>Built a <strong>'Near Me'</strong> radius search combining the browser's <strong>Geolocation API</strong> with Google Places Autocomplete, including a manual-entry fallback for addresses Google's database can't resolve.</li>
-                <li>Originally sketched ratings as a single field on claims, then recognized mid-build that both parties in a return might want to rate each other independently, redesigned it as a proper one-row-per-rater table before shipping.</li>
-                <li>Discovered, by reading the actual code rather than assuming it worked, that no code path ever transitioned an item to 'resolved' — the claim flow just... never closed. Designed and shipped the missing piece: an either-party 'Mark as Returned' action, plus the ratings and trust-stat features that depended on it.</li>
-                <li>Diagnosed and resolved a live production outage caused by a DNS nameserver misconfiguration (BasicDNS silently switched to Custom DNS) — an infrastructure debugging skill distinct from application-level bug fixing.</li>
-                <li>Designed campus-based browsing as a smarter default filter, not access control — a lightweight, single-database alternative to building real multi-tenant infrastructure."</li>
+                <li>Used SQL transactions and composite UNIQUE/CHECK constraints so approving a claim atomically rejects all competing claims, updates item status, and opens a chat, all-or-nothing, with proper rollback on failure.</li>
+                <li>Built a <strong>'Near Me'</strong> radius search combining the browser's <strong>Geolocation API</strong> with Google Places Autocomplete, including a server-side <strong>Geocoding API</strong> fallback so manually entered addresses still resolve to coordinates.</li>
+                <li>Originally sketched ratings as a single field on claims, then recognized mid-build that both parties in a return might want to rate each other independently, and redesigned it as a proper one-row-per-rater table before shipping.</li>
+                <li>Discovered, by reading the actual code rather than assuming it worked, that no code path ever transitioned an item to 'resolved.' Designed and shipped the missing piece: an either-party 'Mark as Returned' action, plus the ratings and trust-stat features that depended on it.</li>
+                <li>Integrated transactional email (Resend) and a server-side geocoding fallback using a fire-and-forget pattern, so a third-party outage never blocks the core user action.</li>
+                <li>Diagnosed a full-application crash that looked like three unrelated bugs (a blank reviews page, a blank dashboard, and blank pages elsewhere) down to one root cause: an API response shape mismatch causing an uncaught render error to unmount the entire React tree. Fixed the bug and added a top-level error boundary so a future failure stays contained to one page.</li>
+                <li>Designed a soft-delete pattern (a <code>deleted_at</code> timestamp instead of a row delete, paired with an HTTP 410 response) so removing a post preserves its claim and rating history rather than cascade-deleting it.</li>
+                <li>Diagnosed and resolved a live production outage caused by a DNS nameserver misconfiguration (BasicDNS silently switched to Custom DNS), an infrastructure debugging skill distinct from application-level bug fixing.</li>
+                <li>Designed campus-based browsing as a smarter default filter, not access control: a lightweight, single-database alternative to building real multi-tenant infrastructure.</li>
             </ul>
 
-            <p><strong>Technologies Used:</strong> React (Vite), Tailwind CSS, Node.js/Express, PostgreSQL, JWT, Google OAuth, Multer, Cloudinary, Vercel, Railway, Git, Google Maps/Places API, Geolocation API.</p>
-            <p><strong>Impact:</strong> This is a live, production web application with real users — not a class project or tutorial clone. It demonstrates end-to-end ownership: architecture, database design, authentication, deployment, and production debugging, the same skills used in a professional engineering role.</p>
+            <p><strong>Technologies Used:</strong> React (Vite), Tailwind CSS, Node.js/Express, PostgreSQL, JWT, Google OAuth, Multer, Cloudinary, Resend, Vercel, Railway, Git, Google Maps/Places API, Geolocation API, Geocoding API.</p>
+            <p><strong>Impact:</strong> This is a live, production web application with real users, not a class project or tutorial clone. It demonstrates end-to-end ownership: architecture, database design, authentication, deployment, and production debugging, the same skills used in a professional engineering role.</p>
         </div>
     </div>
 
@@ -474,7 +480,7 @@
             <span class="close" onclick="closeModal('game-project')">&times;</span>
             <h2>Game Project: Hand Under Ball</h2>
             <p>Developed a dynamic, physics-based browser game featuring real-time collision detection, particle effects, and responsive gameplay mechanics. The game challenges players to navigate multiple bouncing balls without collision while implementing sophisticated scoring systems and power-up mechanics.</p>
-            <p><strong>Inspiration:</strong> From asking "How do games work?" as a child to building one myself—this project bridges the gap between curiosity and creation, making a unique yet fun game anyone can play.</p>
+            <p><strong>Inspiration:</strong> From asking "How do games work?" as a child to building one myself, this project bridges the gap between curiosity and creation, making a unique yet fun game anyone can play.</p>
             <p><strong>Key Features:</strong></p>
              <ul>
                 <li>Realistic ball physics with gravity, damping, and energy conservation.</li>
@@ -550,7 +556,7 @@
             <span class="close" onclick="closeModal('shell-project')">&times;</span>
             <h2>Personalized PhotoGallery With Firebase</h2>
             <p>A curated collection of photography showcasing natural beauty, textures, and moments captured through my lens. This gallery represents my passion for visual storytelling and artistic expression.</p>
-            <p><strong>Inspiration:</strong> My love for capturing nature and moments led me to create a personalized gallery that transforms scattered photos into beautifully organized albums—perfect for any photography enthusiast.</p>
+            <p><strong>Inspiration:</strong> My love for capturing nature and moments led me to create a personalized gallery that transforms scattered photos into beautifully organized albums, perfect for any photography enthusiast.</p>
             <p><strong>Key Features:</strong></p>
             <ul>
                 <li>Implemented Secure Google OAuth authentication flow.</li>
@@ -585,7 +591,7 @@
             <span class="close" onclick="closeModal('canyon-project')">&times;</span>
             <h2>My Writing</h2>
             <p>This isn't a tech related project. This is just a project that showcase my writing skills partly on my Medium page.</p>
-            <p><strong>Inspiration:</strong> When speaking feels uncertain, writing becomes my superpower. Through words, I can be direct without hesitation, expressive without limits, and reach hearts across any distance—proving that passion often matters more than perfection.</p>
+            <p><strong>Inspiration:</strong> When speaking feels uncertain, writing becomes my superpower. Through words, I can be direct without hesitation, expressive without limits, and reach hearts across any distance, proving that passion often matters more than perfection.</p>
             <p><strong>Writing List:</strong></p>
             <ul>
                 <li>1. Wait For Your Season</li>

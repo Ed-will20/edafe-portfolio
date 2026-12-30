@@ -791,6 +791,60 @@ h1, h2, h3, .section-title, .logo, .nav-links,
     transform: translateY(-2px);
 }
 
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+}
+
+.project-links .live-link {
+    margin-top: 0;
+}
+
+.secondary-link {
+    color: var(--accent-soft);
+    background: transparent;
+    text-decoration: none;
+    font-family: 'Fira Code', monospace;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.35rem 0.85rem;
+    border-radius: 20px;
+    border: 1px solid var(--border-accent);
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.secondary-link:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.case-study-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.8rem 1.5rem;
+    background: linear-gradient(45deg, var(--accent), var(--accent-soft));
+    color: var(--bg-dark);
+    text-decoration: none;
+    border-radius: 50px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    margin: 0.5rem 0 1.5rem;
+}
+
+.case-study-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
+    background: linear-gradient(45deg, var(--accent-soft), var(--accent));
+}
+
 .project-image {
     height: 200px;
     background: linear-gradient(135deg, #1e3a5f 0%, #0b1220 100%);
@@ -805,28 +859,28 @@ h1, h2, h3, .section-title, .logo, .nav-links,
 }
 
 .project-image.game {
-    background-image: url('portfolio-images/project1.png');
+    background-image: url('project1.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .project-image.language {
-    background-image: url('portfolio-images/languagenotes.png');
+    background-image: url('languagenotes.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .project-image.photogallery {
-    background-image: url('portfolio-images/@Brianna.jpg');
+    background-image: url('@Brianna.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 .project-image.canyon {
-    background-image: url('portfolio-images/writing.png');
+    background-image: url('writing.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

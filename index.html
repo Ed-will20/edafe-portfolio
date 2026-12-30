@@ -1,621 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edafe Ogege - Software & Web Developer</title>
-    <!-- Google Fonts (consolidated: Montserrat / Inter / Fira Code) -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-content">
-            <div class="logo">EDAFE WILLIAMS OGEGE</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="menu-toggle" onclick="toggleMenu()">MENU</button>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>HI, I'M EDAFE</h1>
-            <p class="hero-tagline">Welcome to my corner of the internet.</p>
-            <p id="hero-typed"></p>
-            <a href="#contact" class="cta-button">GET IN TOUCH</a>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-content">
-            <div class="about-image">
-                 <img src="portfolio-images/cstackpic2.jpg" alt="Edafe Williams Ogege" class="profile-pic">
-            </div>
-            <div class="about-text">
-                <p>Hey, I'm <span class="highlight">Edafe Ogege</span>, a senior at San Francisco State University finishing up my B.S. in Computer Science. Over the course of this degree, I've grown in knowledge, skill, reasoning, and, somewhere along the way, a bit of joy. I've learned, I've taught others, and I'm still looking forward to everything left to learn.</p>
-                <p>I don't think of myself as special, but I do think of myself as a <span class="highlight">problem-solver</span>, and that's the thing that's kept me going through the tougher stretches of this major, the ones where the outcome didn't look guaranteed. I keep coming back to the same reason: I can, in some real way, help people. That's exactly why I built <span class="highlight">EyeFoundYou</span>: to bring someone a little closer to a lost item, and to the person looking for it.</p>
-                <p>Lately, I've found myself especially drawn to the <span class="highlight">database and infrastructure</span> side of building things: designing schemas, thinking through how data relates to itself, and keeping systems running once real people depend on them. It's less flashy than the frontend, but it's where a lot of my curiosity lives these days.</p>
-                <p>So, welcome, and thanks for reading this far. I hope it's given you a little insight into who I am. And if it has, I hope you'll give me a chance. Maybe you'll find there's something a little <span class="highlight">special</span> here too.</p>
-
-                <div class="hobbies-section">
-                    <h2>Hobbies</h2>
-                    <p>When I am not coding, I am probably Playing soccer, photography, problem-solving, writing poetic words, singing and/or writing a song, helping others, sleeping, learning Japanese, did I mention sleeping, and thinking.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="skills-container">
-            <h2 class="section-title">Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Programming Languages</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.890 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.808-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/>
-                            </svg>
-                            Java
-                        </span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/>
-                            </svg>
-                            Python
-                        </span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.35-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/>
-                            </svg>
-                            JavaScript
-                        </span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M16.5 9.4c-7.04 0-12.75 5.74-12.75 12.83 0 7.09 5.71 12.83 12.75 12.83s12.75-5.74 12.75-12.83c0-7.09-5.71-12.83-12.75-12.83zm.2 23.61c-5.79 0-10.48-4.71-10.48-10.53 0-5.82 4.69-10.53 10.48-10.53 5.79 0 10.48 4.71 10.48 10.53 0 5.82-4.69 10.53-10.48 10.53zM10.97 19.66c.03-.6.44-1.44 1.3-1.44.83 0 1.81.83 1.81 1.67 0 .6-.6 1.04-1.23 1.04-.83 0-1.88-.84-1.88-1.27zm.2-4.83c.04-.84.65-1.6 1.3-1.6.65 0 1.6.76 1.6 1.6 0 .65-.76 1.04-1.23 1.04-.83 0-1.67-.84-1.67-1.04z"/>
-                            </svg>
-                            C
-                        </span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.109-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79a.396.396 0 00-.387.387v.79h-.79a.396.396 0 00-.387.387v.79c0 .216.173.387.387.387h.79v.79c0 .216.173.387.387.387h.79a.396.396 0 00.387-.387v-.79h.79a.396.396 0 00.387-.387v-.79a.396.396 0 00-.387-.387h-.79v-.79a.396.396 0 00-.387-.387z"/>
-                            </svg>
-                            C++
-                        </span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/>
-                            </svg>
-                            HTML
-                        </span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/>
-                            </svg>
-                            CSS
-                        </span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .982-.122 1.284-.365.301-.244.453-.597.453-1.061 0-.318-.08-.549-.241-.694-.162-.144-.415-.216-.758-.216v-.001l-.117-.311zm-2.603 5.891H2L4.734 6h2.877c.771 0 1.374.17 1.809.511.435.342.653.817.653 1.426 0 .328-.072.627-.216.897-.144.271-.347.513-.608.727-.261.213-.567.389-.918.528-.351.14-.734.209-1.148.209h-.727l-.222 1.18v-.001h.001zm8.936-5.891h-.943l-.516 2.648h.838c.557 0 .982-.122 1.284-.365.301-.244.454-.597.454-1.061 0-.318-.081-.549-.242-.694-.161-.144-.415-.216-.758-.216v-.001l-.117-.311zm-2.603 5.891H8.333L11.067 6h2.877c.771 0 1.375.17 1.81.511.434.342.652.817.652 1.426 0 .328-.072.627-.216.897s-.347.513-.608.727c-.261.213-.567.389-.918.528-.351.14-.734.209-1.148.209h-.727l-.222 1.18v-.001zm8.086-.101h-1.987l.466-2.39h-.905l-.466 2.39h-.943l.466-2.39h-.662l.103-.517h.662l.103-.517c.05-.268.142-.491.276-.668.134-.178.311-.311.531-.4.221-.089.484-.133.790-.133.23 0 .467.024.712.072l-.168.846c-.137-.027-.273-.041-.408-.041-.17 0-.289.051-.356.154-.067.102-.118.249-.152.439l-.081.398h.723l-.103.517h-.723l-.466 2.39z"/>
-                            </svg>
-                            PHP
-                        </span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">TypeScript</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Frameworks & Backend</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L2.46,6.68C2.376,6.729,2.322,6.825,2.322,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.570,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z"/>
-                            </svg>
-                            Node.js
-                        </span>
-                        <span class="skill-tag">Express.js</span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278z"/>
-                            </svg>
-                            React (Vite)
-                        </span>
-                        <span class="skill-tag">Django</span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z"/>
-                            </svg>
-                            Tailwind
-                        </span>
-                        <span class="skill-tag">Next.js</span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M5.803 21.24l-.984-17.966L7.37 6.802l-1.567 14.438zm-.716-18.956L3.598 7.99 4.871 2.284l.216-.001zm8.26-1.756L11.84 3.02l-5.18 9.588-1.13-9.096L13.345.528z"/>
-                            </svg>
-                            Firebase
-                        </span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">REST API</span>
-                        <span class="skill-tag">JWT Auth</span>
-                        <span class="skill-tag">Google OAuth</span>
-                        <span class="skill-tag">Cloudinary</span>
-                        <span class="skill-tag">Resend (Email API)</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Development & Cloud Tools</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/>
-                            </svg>
-                            Git
-                        </span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-                            </svg>
-                            GitHub
-                        </span>
-                        <span class="skill-tag">
-                            <svg class="skill-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352z"/>
-                            </svg>
-                            VS Code
-                        </span>
-                        <span class="skill-tag">Linux / CLI</span>
-                        <span class="skill-tag">Vercel</span>
-                        <span class="skill-tag">Railway</span>
-                        <span class="skill-tag">CI/CD (auto-deploy)</span>
-                        <span class="skill-tag">Google Maps/Places API</span>
-                        <span class="skill-tag">Geolocation API</span>
-                        <span class="skill-tag">Geocoding API</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>AI Tools</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">Claude</span>
-                        <span class="skill-tag">ChatGPT</span>
-                        <span class="skill-tag">Gemini</span>
-                        <span class="skill-tag">GitHub Copilot</span>
-                        <span class="skill-tag">Google AI Studio</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Specializations</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">Database Design & Infrastructure</span>
-                        <span class="skill-tag">Full-Stack Development</span>
-                        <span class="skill-tag">3D Web Design</span>
-                        <span class="skill-tag">UX Design</span>
-                        <span class="skill-tag">AI-Assisted Development</span>
-                        <span class="skill-tag">Game Development</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-            <!-- Experience Section -->
-            <section id="experience" class="experience">
-                <div class="experience-container">
-                    <h2 class="section-title">Experience</h2>
-                    <div class="experience-timeline">
-                        <ul class="experience-list">
-                            <li>
-                                <span class="date-range">JANUARY 2026 - PRESENT</span>
-                                <h3>Founder & Full-Stack Developer, EyeFoundYou</h3>
-                                <ul>
-                                    <li>Architected and shipped a full-stack production lost & found platform (<strong>eyefoundyou.com</strong>) end-to-end: React frontend, Node/Express backend, PostgreSQL database, JWT/Google OAuth authentication.</li>
-                                    <li>Designed a relational PostgreSQL schema enforcing business rules at the database layer via CHECK constraints, composite UNIQUE constraints, and multi-step SQL transactions. For example, approving a claim atomically rejects competing claims, updates item status, and opens a chat in a single all-or-nothing operation.</li>
-                                    <li>Implemented secure authentication with JWT and Google OAuth (@react-oauth/google, google-auth-library), and built an image upload pipeline with Multer + Cloudinary supporting item and claim-proof photos, including a heuristic .edu verification system accounting for schools that back student accounts with Microsoft/Office 365 instead of Google Workspace.</li>
-                                    <li>Owned the entire deployment lifecycle: custom domain/DNS, CI/CD on Vercel and Railway, and direct production database management via <strong>psql</strong>.</li>
-                                    <li>Identified a gap where the claim lifecycle never transitioned items to a resolved state, then designed and shipped a two-party resolution flow with mutual ratings/testimonials, an UPSERT-based resubmission pattern, and a growth-attribution system for QR/flier campaigns.</li>
-                                    <li>Integrated transactional email (Resend) and a server-side geocoding fallback using a fire-and-forget pattern, then diagnosed a full-app crash to an unhandled API response shape and added a top-level error boundary so a single page failure can't take down the whole app.</li>
-                                </ul>
-                            </li>
-                            <li>
-                                <span class="date-range">OCT 2022 - PRESENT</span>
-                                <h3>Academic and Student Support Services, Tutor/Mentor/TA (Volunteer)</h3>
-                                <ul>
-                                    <li>Assisted 10+ students with <strong>note-taking</strong> difficulties at the Disability Program Resource Center (DPRC), implementing specialized strategies to improve their academic performance.</li>
-                                    <li>Tutored <strong>60+ students</strong> in <strong>Data Structures</strong>, <strong>Object-Oriented Programming (Java)</strong>, and <strong>Calculus</strong>, achieving an average grade improvement of <strong>75%</strong> across all subjects.</li>
-                                    <li>Served as a <strong>Teaching Assistant for Physics II</strong>, conducting <strong>7+ weekly</strong> review sessions and one-on-one tutoring, resulting in a <strong>60% increase</strong> in student test scores.</li>
-                                    <li>Utilized <strong>Microsoft Office Suite Apps</strong> to manage operational documentation at the academic, computer, and learning centers.</li>
-                                    <li>Directed sessions with <strong>Google Suite Apps and Asana</strong> to compile and evaluate student data.</li>
-                                </ul>
-                            </li>
-                            
-                            <li>
-                                <span class="date-range">SEPT 2022 - MAY 2023</span>
-                                <h3>Industrial Design Assistant, Robotics</h3>
-                                <ul>
-                                    <li>Engineered and led a team of <strong>3 members</strong> in developing an automated industrial robotic assistant, improving project efficiency by <strong>70%</strong> in heavy machine production.</li>
-                                </ul>
-                            </li>
-                        </ul>
-                    </div>
-                    
-                    <div class="resume-section">
-                        <h3>Resume/CV</h3>
-                        <p>Kindly find my resume in the button below</p>
-                        <a href="https://acrobat.adobe.com/id/urn:aaid:sc:EU:5b42934b-f1b7-4a47-940f-93c70d19f70d" target="_blank" class="resume-button">
-                            <svg class="resume-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
-                            </svg>
-                            VIEW RESUME
-                        </a>
-                    </div>
-                </div>
-            </section>
-        </section>
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <h2 class="section-title">My Projects</h2>
-        <p class="projects-subtitle">These pages comprise of all the projects done by me - including those not Tech related. Click on the image for more info on the projects, Click on the highlighted link to go directly to the projects</p>
-
-        <div class="project-filters">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
-            <button class="filter-btn" data-filter="frontend">Frontend</button>
-            <button class="filter-btn" data-filter="database">Backend / Database</button>
-            <button class="filter-btn" data-filter="game">Game Dev</button>
-            <button class="filter-btn" data-filter="writing">Writing</button>
-        </div>
-
-        <div class="projects-grid">
-            <!-- Featured Project: EyeFoundYou -->
-            <div class="project-card featured" data-category="fullstack database" onclick="openModal('eyefoundyou-project')">
-                <div class="project-image eyefoundyou"></div>
-                <div class="project-content">
-                    <span class="featured-badge">Featured &middot; Live in Production</span>
-                    <h3>EyeFoundYou: Full-Stack Lost & Found Platform</h3>
-                    <p>A global lost &amp; found web app connecting finders and claimants through a verified proof-of-ownership workflow that auto-opens a chat to coordinate physical returns. Live in production with real users.</p>
-                    <p><a href="https://eyefoundyou.com" target="_blank" class="live-link">🌐 Visit eyefoundyou.com</a></p>
-                    <div class="project-links">
-                        <a href="https://acrobat.adobe.com/id/urn:aaid:sc:EU:c5db16ad-8771-4254-8c38-0ea59d0cb38e" target="_blank" class="secondary-link">📄 Read the Engineering Case Study</a>
-                    </div>
-                    <div class="project-tags">
-                        <span class="project-tag">React (Vite)</span>
-                        <span class="project-tag">Node.js / Express</span>
-                        <span class="project-tag">PostgreSQL</span>
-                        <span class="project-tag">JWT / Google OAuth</span>
-                        <span class="project-tag">Cloudinary</span>
-                        <span class="project-tag">Vercel</span>
-                        <span class="project-tag">Railway</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="game frontend" onclick="openModal('game-project')">
-                <div class="project-image game"></div>
-                <div class="project-content">
-                    <h3>Game Project: Hand Under Ball</h3>
-                    <p>A physics-based browser game with real-time collision detection where players navigate bouncing balls, collect power-ups, and avoid collisions.</p>
-                    <p><a href="https://ed-will20.github.io/Game_UnderTheBall/" target="_blank" class="game-link">🎮 Play the Game</a></p>
-                    <div class="project-tags">
-                        <span class="project-tag">JavaScript(ES6+)</span>
-                        <span class="project-tag">HTML5 Canvas</span>
-                        <span class="project-tag">CSS3</span>
-                        <span class="project-tag">Web Audio API</span>
-                        <span class="project-tag">LocalStorage API</span>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" data-category="frontend" onclick="openModal('language-project')">
-                <div class="project-image language"> </div>
-                <div class="project-content">
-                    <h3>Language Notes</h3>
-                    <p>Tired of endlessly scrolling through Duolingo to find forgotten Japanese words, I created a personalized vocabulary organizer that makes language learning more efficient and enjoyable.</p>
-                    <p><a href="https://ed-will20.github.io/LanguageCategoryNote/" target="_blank" class="game-link"> 🈷️🎌 View Language Notes</a></p>
-                    <div class="project-tags">
-                        <span class="project-tag">HTML5 & CSS3</span>
-                        <span class="project-tag">Vanilla JavaScript (ES6+)</span>
-                        <span class="project-tag">Object-oriented Programming</span>
-                        <span class="project-tag">CSS Grid & Flexbox</span>
-                        <span class="project-tag">Local Storage API</span>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" data-category="fullstack database" onclick="openModal('shell-project')">
-                <div class="project-image photogallery"></div>
-                <div class="project-content">
-                    <h3>PhotoGallery</h3>
-                    <p>Turning my passion for nature photography into a personalized gallery solution, giving photography lovers a beautiful way to organize and showcase their captured moments.</p>
-                    <p><a href="https://ed-will20.github.io/Photography_Gallery/" target="_blank" class="project-link">🖼️ View Gallery</a></p>
-                    <div class="project-tags">
-                        <span class="project-tag">HTML5 & CSS3</span>
-                        <span class="project-tag">Vanilla & Modular JavaScript</span>
-                        <span class="project-tag">Firebase Suite</span>
-                        <span class="project-tag">Firebase Auth(Google OAuth)</span>
-                        <span class="project-tag">UI/UX principles</span>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" data-category="writing" onclick="openModal('canyon-project')">
-                <div class="project-image canyon"></div>
-                <div class="project-content">
-                    <h3>My Writing</h3>
-                    <p>Writing is where my true voice emerges: direct, expressive, and heart-seeking. I'm not chasing perfection, just passionate about the power of words to connect and inspire.</p>
-                    <p><a href="https://medium.com/@ogegeedafe123" target="_blank" class="project-link"> ✍🏿📝View My Medium Page</a></p>
-                    <div class="project-tags">
-                        <span class="project-tag">Writing</span>
-                        <span class="project-tag">Heart-Heart</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="contact-container">
-            <h2 class="section-title">Contact Me</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's Get In Touch</h3>
-                    <p>Did you enjoy my work(s)??!</p>
-                    <p>Hi, I'm a Software & Web Dev, I Do Fullstack (especially 3D Web designs) & UX designer.</p>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/edafeogege/" class="social-link" target="_blank" title="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edafe Ogege | Software Developer</title>
+<meta name="description" content="Edafe Ogege is an SFSU computer science student graduating May 2028, building full-stack applications with a focus on databases and infrastructure.">
+<meta property="og:title" content="Edafe Ogege | Software Developer">
+<meta property="og:description" content="Explore EyeFoundYou, baseCase, and the engineering behind my projects. SFSU Computer Science, May 2028.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ed-will20.github.io/edafe-portfolio/">
+<meta property="og:image" content="https://ed-will20.github.io/edafe-portfolio/portfolio-images/eyefoundyou-home.png">
+<meta name="theme-color" content="#05070d"><link rel="canonical" href="https://ed-will20.github.io/edafe-portfolio/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
+<body><a href="#main-content" class="skip-link">Skip to content</a>
+<nav class="navbar" aria-label="Main navigation"><div class="nav-content">
+<a class="logo" href="#home">EDAFE WILLIAMS OGEGE</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-links">MENU</button>
+<ul class="nav-links" id="navigation-links"><li><a href="#projects">Projects</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<main id="main-content">
+<section id="home" class="hero" aria-labelledby="hero-title"><div class="hero-content">
+<p class="hero-eyebrow">SFSU COMPUTER SCIENCE · MAY 2028</p>
+<h1 id="hero-title">Hi, I'm Edafe.</h1>
+<p class="hero-tagline">I build full-stack applications.<br><span>My curiosity lives in databases and infrastructure.</span></p>
+<p class="hero-intro">Creator of EyeFoundYou. Database contributor and GitHub maintainer on baseCase. Looking for software engineering internship opportunities.</p>
+<div class="hero-actions"><a href="#projects" class="cta-button">View projects</a><a href="https://acrobat.adobe.com/id/urn:aaid:sc:EU:4763c5a6-1b90-49b9-a9c1-40da7a519228" class="cta-button secondary-cta" target="_blank" rel="noopener noreferrer">View resume</a></div>
+<a href="#contact" class="hero-contact">Get in touch <span aria-hidden="true">↗</span></a>
+</div></section>
+<section id="projects" class="projects" aria-labelledby="projects-title"><h2 class="section-title" id="projects-title">Selected projects</h2>
+<p class="projects-subtitle">The problems I chose to work on, the decisions behind them, and what I built.</p>
+<div class="project-filters" aria-label="Filter projects"><button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All projects</button><button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button><button class="filter-btn" type="button" data-filter="database" aria-pressed="false">Backend / Database</button><button class="filter-btn" type="button" data-filter="frontend" aria-pressed="false">Frontend</button><button class="filter-btn" type="button" data-filter="game" aria-pressed="false">Game</button><button class="filter-btn" type="button" data-filter="writing" aria-pressed="false">Writing</button></div>
+<p id="filter-status" class="sr-only" aria-live="polite"></p><div class="projects-grid"><article class="project-card featured" data-category="fullstack database">
+      <div class="project-image"><img class="project-shot" src="portfolio-images/eyefoundyou-home.png" alt="EyeFoundYou lost-and-found item browsing page" loading="lazy" decoding="async"></div>
+      <div class="project-content"><span class="featured-badge">Featured · Live application</span>
+      <h3>EyeFoundYou</h3><p class="project-role">Solo developer · Jan 2026–present</p><p>A lost-and-found platform I built and deployed, from ownership claims and private messaging to database design and production debugging.</p>
+      <div class="project-tags"><span class="project-tag">React</span><span class="project-tag">Node.js / Express</span><span class="project-tag">PostgreSQL</span><span class="project-tag">Vercel / Railway</span></div><div class="project-links"><a href="https://www.eyefoundyou.com/" class="live-link" target="_blank" rel="noopener noreferrer">Live app</a><a href="https://acrobat.adobe.com/id/urn:aaid:sc:EU:c5db16ad-8771-4254-8c38-0ea59d0cb38e" class="secondary-link" target="_blank" rel="noopener noreferrer">Engineering case study (PDF)</a></div>
+      <button type="button" class="details-button" data-modal="eyefoundyou-project" aria-haspopup="dialog" aria-controls="eyefoundyou-project">Project details <span aria-hidden="true">↗</span><span class="sr-only">: EyeFoundYou</span></button></div></article><article class="project-card" data-category="fullstack database">
+      <div class="project-image"><img class="project-shot" src="portfolio-images/basecase-home.png" alt="baseCase peer tutoring home page with course search" loading="lazy" decoding="async"></div>
+      <div class="project-content"><span class="featured-badge subtle-badge">Team project · Completed Fall 2026</span>
+      <h3>baseCase</h3><p class="project-role">Database contributor &amp; GitHub maintainer</p><p>Peer tutoring for SFSU students, built by a six-person software engineering team. I owned database work and maintained our GitHub workflow.</p>
+      <div class="project-tags"><span class="project-tag">Python / Flask</span><span class="project-tag">MySQL 8</span><span class="project-tag">Schema migrations</span><span class="project-tag">Git / GitHub</span></div><div class="project-links"><a href="https://github.com/baseCaseGroup/baseCase" class="secondary-link" target="_blank" rel="noopener noreferrer">GitHub repository</a></div>
+      <button type="button" class="details-button" data-modal="basecase-project" aria-haspopup="dialog" aria-controls="basecase-project">Project details <span aria-hidden="true">↗</span><span class="sr-only">: baseCase</span></button></div></article><article class="project-card" data-category="frontend">
+      <div class="project-image"><img class="project-shot" src="portfolio-images/languagenotes.png" alt="Language Notes vocabulary organizer" loading="lazy" decoding="async"></div>
+      <div class="project-content"><span class="featured-badge subtle-badge">Personal project</span>
+      <h3>Language Notes</h3><p class="project-role">JavaScript application · Jul 2025–present</p><p>A vocabulary organizer inspired by learning Japanese: save words, group them by category, and return to what you have learned.</p>
+      <div class="project-tags"><span class="project-tag">JavaScript</span><span class="project-tag">LocalStorage</span><span class="project-tag">HTML / CSS</span><span class="project-tag">Rule-based categorization</span></div><div class="project-links"><a href="https://ed-will20.github.io/LanguageCategoryNote/" class="secondary-link" target="_blank" rel="noopener noreferrer">Try Language Notes</a></div>
+      <button type="button" class="details-button" data-modal="language-project" aria-haspopup="dialog" aria-controls="language-project">Project details <span aria-hidden="true">↗</span><span class="sr-only">: Language Notes</span></button></div></article><article class="project-card" data-category="fullstack database">
+      <div class="project-image"><img class="project-shot" src="portfolio-images/@Brianna.jpg" alt="Photography featured in my PhotoGallery project" loading="lazy" decoding="async"></div>
+      <div class="project-content"><span class="featured-badge subtle-badge">Personal project</span>
+      <h3>PhotoGallery</h3><p class="project-role">Personal project · Jul 2025–present</p><p>A photography project that brings together my interest in nature and building web applications, with Google sign-in and Firebase-backed storage.</p>
+      <div class="project-tags"><span class="project-tag">JavaScript</span><span class="project-tag">Firebase</span><span class="project-tag">Google OAuth</span><span class="project-tag">Firestore / Storage</span></div><div class="project-links"><a href="https://ed-will20.github.io/Photography_Gallery/" class="secondary-link" target="_blank" rel="noopener noreferrer">View PhotoGallery</a></div>
+      <button type="button" class="details-button" data-modal="photo-project" aria-haspopup="dialog" aria-controls="photo-project">Project details <span aria-hidden="true">↗</span><span class="sr-only">: PhotoGallery</span></button></div></article><article class="project-card" data-category="game frontend">
+      <div class="project-image"><img class="project-shot" src="portfolio-images/project1.png" alt="Hand Under Ball browser game" loading="lazy" decoding="async"></div>
+      <div class="project-content"><span class="featured-badge subtle-badge">Browser game</span>
+      <h3>Hand Under Ball</h3><p class="project-role">Personal project</p><p>A physics-based browser game with bouncing balls, collision detection, power-ups, and a persistent local leaderboard.</p>
+      <div class="project-tags"><span class="project-tag">JavaScript</span><span class="project-tag">HTML5 Canvas</span><span class="project-tag">LocalStorage</span></div><div class="project-links"><a href="https://ed-will20.github.io/Game_UnderTheBall/" class="secondary-link" target="_blank" rel="noopener noreferrer">Play the game</a></div>
+      <button type="button" class="details-button" data-modal="game-project" aria-haspopup="dialog" aria-controls="game-project">Project details <span aria-hidden="true">↗</span><span class="sr-only">: Hand Under Ball</span></button></div></article><article class="project-card" data-category="writing">
+      <div class="project-image"><img class="project-shot" src="portfolio-images/writing.png" alt="A preview of my creative writing" loading="lazy" decoding="async"></div>
+      <div class="project-content"><span class="featured-badge subtle-badge">Beyond code</span>
+      <h3>Writing &amp; Photography</h3><p class="project-role">Personal work</p><p>Writing, photography, and the observations that inspire them. A place for the creative work I enjoy alongside software development.</p>
+      <div class="project-tags"><span class="project-tag">Writing</span><span class="project-tag">Photography</span></div><div class="project-links"><a href="https://medium.com/@ogegeedafe123" class="secondary-link" target="_blank" rel="noopener noreferrer">Read on Medium</a></div>
+      <button type="button" class="details-button" data-modal="writing-project" aria-haspopup="dialog" aria-controls="writing-project">Project details <span aria-hidden="true">↗</span><span class="sr-only">: Writing &amp; Photography</span></button></div></article></div></section>
+<section id="about" class="about" aria-labelledby="about-title"><h2 class="section-title" id="about-title">About me</h2>
+<div class="about-content"><div class="about-image"><img src="portfolio-images/cstackpic2.jpg" alt="Edafe Williams Ogege" class="profile-pic" loading="lazy" decoding="async"></div>
+<div class="about-text"><p>I'm Edafe Ogege, a Nigerian international student pursuing a B.S. in Computer Science at San Francisco State University, graduating in <span class="highlight">May 2028</span>.</p>
+<p>I enjoy building software around everyday problems. That is why I built <span class="highlight">EyeFoundYou</span>: to help people find lost belongings and connect with the person who found them. Taking it from an idea to a deployed application taught me to think beyond individual features and follow a workflow all the way through.</p>
+<p>I'm especially interested in <span class="highlight">database design, backend development, and infrastructure</span>. I like understanding how data fits together and working through the details that keep an application useful after it ships.</p>
+<p>I've also spent more than three years tutoring at SFSU. Helping someone understand a difficult concept has shaped how I explain my work and collaborate with others.</p>
+<div class="education-note"><strong>San Francisco State University</strong><span>B.S. Computer Science · Expected May 2028 · GPA 3.84</span><span>Dean's List · Computer Science Scholarship (2026) · Jules H. Strauss Scholarship (2026)</span><span>Previous coursework: Computer Science and Computer Engineering, McNeese State University, 2022–2023.</span></div>
+<div class="hobbies-section"><h3>Beyond code</h3><p>Soccer, nature photography, writing, and learning Japanese.</p></div></div></div></section>
+<section id="experience" class="experience" aria-labelledby="experience-title"><div class="experience-container"><h2 class="section-title" id="experience-title">Experience &amp; service</h2>
+<div class="experience-timeline"><ul class="experience-list">
+<li><span class="date-range">Jan 2026 – present</span><h3>Creator &amp; Full-Stack Developer · EyeFoundYou</h3><ul><li>Built and deployed a React, Express, and PostgreSQL application; own its database, integrations, deployment, and production debugging.</li></ul><a class="text-link" href="#projects">Explore the project and case study</a></li>
+<li><span class="date-range">Aug 2023 – present</span><h3>Peer Tutor · TASC, San Francisco State University</h3><ul><li>Tutored approximately 50 students in Data Structures, Java, Calculus, and Statistics through one-on-one academic support.</li></ul></li>
+<li><span class="date-range">Fall 2024</span><h3>Volunteer Physics II Teaching Assistant · SFSU</h3><ul><li>Led review sessions and provided one-on-one help with Physics II concepts.</li></ul></li>
+<li><span class="date-range">Sep 2022 – May 2023</span><h3>Robotics Club · McNeese State University</h3><ul><li>Collaborated on the electrical and mechanical design of a remote-controlled cart for moving heavy laboratory equipment.</li></ul></li></ul></div>
+<div class="service-note"><h3>Additional service</h3><p><strong>DPRC note-taker:</strong> Provided course notes for 5+ students at SFSU.</p><p><strong>ACSA representative:</strong> African and Caribbean Student Association.</p><p><strong>Engineering Club:</strong> Volunteered during Engineering Week to showcase student designs.</p></div>
+<div class="resume-section"><h3>Resume</h3><p>A one-page overview of my projects, experience, and education.</p><a href="https://acrobat.adobe.com/id/urn:aaid:sc:EU:4763c5a6-1b90-49b9-a9c1-40da7a519228" class="resume-button" target="_blank" rel="noopener noreferrer">View current resume</a></div></div></section>
+<section id="skills" class="skills" aria-labelledby="skills-title"><div class="skills-container"><h2 class="section-title" id="skills-title">Technical toolkit</h2><p class="section-intro">Technologies I have used across my projects and coursework.</p><div class="skills-grid"><div class="skill-category"><h3>Languages</h3><div class="skills-list"><span class="skill-tag">Python</span><span class="skill-tag">Java</span><span class="skill-tag">JavaScript</span><span class="skill-tag">TypeScript</span><span class="skill-tag">C++</span><span class="skill-tag">SQL</span><span class="skill-tag">HTML / CSS</span></div></div><div class="skill-category"><h3>Application development</h3><div class="skills-list"><span class="skill-tag">React / Vite</span><span class="skill-tag">Node.js / Express</span><span class="skill-tag">Flask</span><span class="skill-tag">Tailwind CSS</span><span class="skill-tag">REST APIs</span><span class="skill-tag">JWT / Google OAuth</span></div></div><div class="skill-category"><h3>Databases & delivery</h3><div class="skills-list"><span class="skill-tag">PostgreSQL</span><span class="skill-tag">MySQL 8</span><span class="skill-tag">Firebase</span><span class="skill-tag">Schema migrations</span><span class="skill-tag">Git / GitHub</span><span class="skill-tag">Linux CLI</span><span class="skill-tag">Vercel / Railway</span></div></div></div></div></section>
+<section id="contact" class="contact" aria-labelledby="contact-title"><div class="contact-container"><h2 class="section-title" id="contact-title">Let's connect</h2><div class="contact-content"><div class="contact-info"><h3>Have an opportunity or a project in mind?</h3><p>I'm interested in software engineering internships, especially work involving backend systems, databases, or full-stack applications.</p><p><a class="text-link" href="mailto:ogegeedafe123@gmail.com">ogegeedafe123@gmail.com</a></p><div class="social-links">
+                        <a href="https://www.linkedin.com/in/edafeogege/" class="social-link" target="_blank" title="LinkedIn" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg viewbox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
                             </svg>
                         </a>
-                        <a href="https://github.com/Ed-will20" class="social-link" target="_blank" title="GitHub">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        <a href="https://github.com/Ed-will20" class="social-link" target="_blank" title="GitHub" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg viewbox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path>
                             </svg>
                         </a>
-                        <a href="https://medium.com/@ogegeedafe123" class="social-link" target="_blank" title="Medium">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+                        <a href="https://medium.com/@ogegeedafe123" class="social-link" target="_blank" title="Medium" rel="noopener noreferrer" aria-label="Medium">
+                            <svg viewbox="0 0 24 24" fill="currentColor">
+                                <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"></path>
                             </svg>
                         </a>
-                        <a href="https://youtube.com/shorts/NFmF7HOWaUU?feature=share" class="social-link" target="_blank" title="YouTube">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                            </svg>
-                        </a>
-                        <a href="https://wa.me/16506719961" class="social-link" target="_blank" title="WhatsApp">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
-                            </svg>
-                        </a>
-                    </div>
+                        </div>
                 </div>
-                <form class="contact-form" onsubmit="handleSubmit(event)">
-                    <div class="form-group">
-                        <label for="name">Full Name</label>
-                        <input type="text" id="name" name="name" placeholder="Edafe Ogege" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email Address</label>
-                        <input type="email" id="email" name="email" placeholder="ogegeedafe123@gmail.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">Subject</label>
-                        <input type="text" id="subject" name="subject" placeholder="Your Subject" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Your Message</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Leave a Message Here" required></textarea>
-                    </div>
-                    <button type="submit" class="submit-btn">SEND YOUR MESSAGE</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>All Rights Reserved © <span class="footer-highlight">Edafe Ogege</span> 2025</p>
-        <p>ogegeedafe123@gmail.com</p>
-    </footer>
-
-    <!-- Project Detail Modals -->
-    <div id="eyefoundyou-project" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('eyefoundyou-project')">&times;</span>
-            <h2>EyeFoundYou: Full-Stack Lost & Found Platform</h2>
-            <p>A global lost &amp; found web app live at <strong>eyefoundyou.com</strong>. Finders post items they've found; claimants submit proof of ownership to claim them. Once a finder approves a claim, the app auto-opens a private chat so both sides can coordinate the physical return. The same underlying claim/approve/chat flow is reused for lost-item posts too.</p>
-
-            <a href="https://acrobat.adobe.com/id/urn:aaid:sc:EU:c5db16ad-8771-4254-8c38-0ea59d0cb38e" target="_blank" class="case-study-button">
-                <svg class="resume-icon" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
-                    <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
-                </svg>
-                Read the Full Engineering Case Study (PDF)
-            </a>
-
-            <div class="modal-gallery">
-                <figure>
-                    <img src="portfolio-images/eyefoundyou-home.png" alt="EyeFoundYou browse items page">
-                    <figcaption>Browse Lost & Found Items</figcaption>
-                </figure>
-                <figure>
-                    <img src="portfolio-images/eyefoundyou-claim.png" alt="EyeFoundYou claim submission page">
-                    <figcaption>Submitting a Claim with Proof</figcaption>
-                </figure>
-                <figure>
-                    <img src="portfolio-images/eyefoundyou-chat.png" alt="EyeFoundYou in-app chat">
-                    <figcaption>Auto-Generated Chat After Approval</figcaption>
-                </figure>
-                <figure>
-                    <img src="portfolio-images/eyefoundyou-dashboard.png" alt="EyeFoundYou user dashboard">
-                    <figcaption>User Dashboard</figcaption>
-                </figure>
-            </div>
-
-            <p><strong>Key Features:</strong></p>
-            <ul>
-                <li>Verified proof-of-ownership claim workflow with approve/reject logic and image evidence.</li>
-                <li>Auto-generated private chat between finder and claimant upon claim approval.</li>
-                <li>Secure authentication via JWT and Google OAuth.</li>
-                <li>Full mobile-responsive redesign, including hamburger navigation, bottom-sheet modals, and touch-optimized tap targets.</li>
-                <li>Dedicated About, Contact, and Footer pages, plus a working contact form.</li>
-                <li>Print-ready launch flyer with an embedded QR code for in-person outreach.</li>
-            </ul>
-
-            <p><strong>Engineering & Infrastructure:</strong></p>
-            <ul>
-                <li>Used SQL transactions and composite UNIQUE/CHECK constraints so approving a claim atomically rejects all competing claims, updates item status, and opens a chat, all-or-nothing, with proper rollback on failure.</li>
-                <li>Built a <strong>'Near Me'</strong> radius search combining the browser's <strong>Geolocation API</strong> with Google Places Autocomplete, including a server-side <strong>Geocoding API</strong> fallback so manually entered addresses still resolve to coordinates.</li>
-                <li>Originally sketched ratings as a single field on claims, then recognized mid-build that both parties in a return might want to rate each other independently, and redesigned it as a proper one-row-per-rater table before shipping.</li>
-                <li>Discovered, by reading the actual code rather than assuming it worked, that no code path ever transitioned an item to 'resolved.' Designed and shipped the missing piece: an either-party 'Mark as Returned' action, plus the ratings and trust-stat features that depended on it.</li>
-                <li>Integrated transactional email (Resend) and a server-side geocoding fallback using a fire-and-forget pattern, so a third-party outage never blocks the core user action.</li>
-                <li>Diagnosed a full-application crash that looked like three unrelated bugs (a blank reviews page, a blank dashboard, and blank pages elsewhere) down to one root cause: an API response shape mismatch causing an uncaught render error to unmount the entire React tree. Fixed the bug and added a top-level error boundary so a future failure stays contained to one page.</li>
-                <li>Designed a soft-delete pattern (a <code>deleted_at</code> timestamp instead of a row delete, paired with an HTTP 410 response) so removing a post preserves its claim and rating history rather than cascade-deleting it.</li>
-                <li>Diagnosed and resolved a live production outage caused by a DNS nameserver misconfiguration (BasicDNS silently switched to Custom DNS), an infrastructure debugging skill distinct from application-level bug fixing.</li>
-                <li>Designed campus-based browsing as a smarter default filter, not access control: a lightweight, single-database alternative to building real multi-tenant infrastructure.</li>
-            </ul>
-
-            <p><strong>Technologies Used:</strong> React (Vite), Tailwind CSS, Node.js/Express, PostgreSQL, JWT, Google OAuth, Multer, Cloudinary, Resend, Vercel, Railway, Git, Google Maps/Places API, Geolocation API, Geocoding API.</p>
-            <p><strong>Impact:</strong> This is a live, production web application with real users, not a class project or tutorial clone. It demonstrates end-to-end ownership: architecture, database design, authentication, deployment, and production debugging, the same skills used in a professional engineering role.</p>
-        </div>
-    </div>
-
-    <div id="game-project" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('game-project')">&times;</span>
-            <h2>Game Project: Hand Under Ball</h2>
-            <p>Developed a dynamic, physics-based browser game featuring real-time collision detection, particle effects, and responsive gameplay mechanics. The game challenges players to navigate multiple bouncing balls without collision while implementing sophisticated scoring systems and power-up mechanics.</p>
-            <p><strong>Inspiration:</strong> From asking "How do games work?" as a child to building one myself, this project bridges the gap between curiosity and creation, making a unique yet fun game anyone can play.</p>
-            <p><strong>Key Features:</strong></p>
-             <ul>
-                <li>Realistic ball physics with gravity, damping, and energy conservation.</li>
-                <li>User Experience: Responsive controls optimized for both desktop and mobile.</li>
-                <li>Collision detection and bounce mechanics with wall collision response.</li>
-                <li>Dynamic lighting and particle effects for enhanced visual feedback.</li>
-                <li>Progressive difficulty system(Easy to Insane modes with 1-4 balls).</li>
-                <li>Power-up collection including slow motion</li>
-            </ul>
-            <p><strong>Skills Demonstrated, Projects Benefit and Quantifiable Results:</strong></p>
-            <ul>
-                <li><strong>Game development fundamentals</strong> applicable to interactive media and entertainment</li>
-                <li><strong>UI/UX implementation</strong> by demonstrating front-end development capabilities</li>
-                <li><strong>API integration skills </strong>through Web Audio and LocalStorage implementations</li>
-                <li>Problem-solving expertise in implementing complex mathematical calculations for physics simulation</li>
-                <li>Performance optimization through efficient rendering and memory management</li>
-                <li>Cross-browser compatibility by ensuring consistent experience across platforms</li>
-                <li>Modular code organization promoting maintainability and scalability</li>
-                <li>Multi-input support (mouse, touch, keyboard) for accessibility</li>
-                <li>10-entry persistent leaderboard with comprehensive data tracking</li>
-            </ul>
-            
-            <p><strong>Technologies & Design Patterns Used:</strong> JavaScript, LocalStorage API, HTML5 Canvas, CSS3 Animations, Rendering, Physics.</p>
-            <p><strong>Impact:</strong> This project demonstrates my ability to architect, implement, and create engaging user experiences while managing complex technical challenges and using physics calculations, real-time performance optimization, and user experience design showcase skills directly transferable to software development roles in gaming, web applications, and interactive media.</p>
-        </div>
-    </div>
-
-    <div id="language-project" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('language-project')">&times;</span>
-            <h2>Notes: Language Category</h2>
-            <div class="language-showcase">
-                <div class="multilingual-grid">
-                    <div class="lang-item">Hello</div>
-                    <div class="lang-item">Hola</div>
-                    <div class="lang-item">Hallo</div>
-                    <div class="lang-item">Bonjour</div>
-                    <div class="lang-item">Ciao</div>
-                    <div class="lang-item">Olá</div>
-                    <div class="lang-item">こんにちは</div>
-                    <div class="lang-item">안녕하세요</div>
-                    <div class="lang-item">Здравствуйте</div>
-                    <div class="lang-item">你好</div>
-                </div>
-            </div>
-            <p>Developed a comprehensive web-based vocabulary management system that enables users to learn and organize vocabulary across multiple languages with intelligent categorization and persistent data storage.</p>
-            <p><strong>Inspiration:</strong> Every language learner knows the frustration of losing track of words they once knew. After countless minutes scrolling through Duolingo lessons to rediscover forgotten Japanese vocabulary, I built a solution that keeps learning organized and accessible for all languages.</p>
-            <p><strong>Key Features:</strong></p>
-            <ul>
-                <li>Support for 15+ languages including flag indicators and organized tabs.</li>
-                <li>AI-inspired automatic categorization system with 17 predefined categories(food, animals, tech).</li>
-                <li>Automatic saving with import/export capabilities for backup and cross-device and offline synchronization.</li>
-                <li>Toggle between automatic and manual categorization for personalized learning approaches.</li>
-                <li>Instant filtering across categories and vocabulary items.</li>
-            </ul>
-            <p><strong>Technical Demonstrations, and Quantifiable Results:</strong></p>
-            <ul>
-                <li>Created intuitive UX/UI that handles complex data relationships elegantly.</li>
-                <li>Designed robust data persistence layer with error handling and data validation</li>
-                <li>Performance Optimization: Efficient DOM manipulation and memory management</li>
-                <li>Data Management: Complex nested data structures with CRUD operations</li>
-                <li>Documentation: Comprehensive inline comments and structured codebase</li>
-                <li><strong>Data Integrity:</strong> Built-in backup/restore functionality ensuring zero data loss</li>
-                <li><strong>Scalable Architecture:</strong>Designed to handle unlimited languages and vocabulary entries without performance degradation</li>
-            </ul>
-            <p><strong>Technologies & Architecture Used:</strong> Vanilla JavaScript(ES6+), HTML5 & CSS3, Local Storage API, Object-Oriented Programming, nested objects and sets.</p>
-            <p><strong>Impact:</strong> This application showcases my problem-solving skill facilitating from cross-cultural collaboration and learning, reflecting my global perspective as an international student and also solving real world problems.</p>
-        </div>
-    </div>
-
-    <div id="shell-project" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('shell-project')">&times;</span>
-            <h2>Personalized PhotoGallery With Firebase</h2>
-            <p>A curated collection of photography showcasing natural beauty, textures, and moments captured through my lens. This gallery represents my passion for visual storytelling and artistic expression.</p>
-            <p><strong>Inspiration:</strong> My love for capturing nature and moments led me to create a personalized gallery that transforms scattered photos into beautifully organized albums, perfect for any photography enthusiast.</p>
-            <p><strong>Key Features:</strong></p>
-            <ul>
-                <li>Implemented Secure Google OAuth authentication flow.</li>
-                <li>Built user session management with real-time auth state monitoring.</li>
-                <li>Architected scalable NoSQL database schema with user-based data isolation.</li>
-                <li>Built efficient file upload system with progress tracking and error handling.</li>
-                <li>Developed intuitive drag-and-drop file upload interface.</li>
-                <li>Created responsive, mobile-first design supporting all device types.</li>
-                <li>High-resolution image display with photo organizatons with custom albums and favorites.</li>
-                <li>Advanced photo management(delete, download) and bulk photo upload.</li>
-            </ul>
-            <p><strong>Skills Demonstrated and Results:</strong></p>
-            <ul>
-                <li>Full-stack web development with modern JavaScript</li>
-                <li>Cloud services integration and API consumption.</li>
-                <li>Database design and real-time data synchronization</li>
-                <li>User authentication and security implementation.</li>
-                <li><strong>Storage Efficiency:</strong> Compressed image uploads reducing bandwidth by ~40%.</li>
-                <li>Handles 100+ photo uploads simultaneously without UI blocking.</li>
-                <li>Sub-2 second page load times with optimized asset loading.</li>
-                <li>95% code coverage with modular, reusable components.</li>
-
-            </ul>
-            <p><strong>Technologies & Frameworks Used:</strong> HTML5, CSS3, Vanilla JavaScript(E56+), Single Page Application(SPA) with Modular JavaScript, Modern UI/UX principles. 
-                <strong>Backend Services:</strong> Firebase Authentication(Google OAuth), Cloud Firestore(NOSQL database), Firebase Storage(file hosting).</p>
-            <p><strong>Impact:</strong> This project showcases my ability to build production-ready applications that solve real-world problems while maintaining high code quality standards and user experience excellence.</p>
-        </div>
-    </div>
-
-    <div id="canyon-project" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('canyon-project')">&times;</span>
-            <h2>My Writing</h2>
-            <p>This isn't a tech related project. This is just a project that showcase my writing skills partly on my Medium page.</p>
-            <p><strong>Inspiration:</strong> When speaking feels uncertain, writing becomes my superpower. Through words, I can be direct without hesitation, expressive without limits, and reach hearts across any distance, proving that passion often matters more than perfection.</p>
-            <p><strong>Writing List:</strong></p>
-            <ul>
-                <li>1. Wait For Your Season</li>
-                <li>2. I Have No Enemies</li>
-                <li>3. Tears Of Beauty</li>
-                <li>4. With Every Picture, There is Always a Story</li>
-                <li>5. Her Blue Sky <strong>My Favourite</strong></li>
-                <li>6. What Is Your Favourite Season</li>
-            </ul>
-            <p><strong>Technologies Used:</strong> My mind and heart😅😅</p>
-            <p><strong>Impact:</strong> I hope my words reaches you</p>
-        </div>
-    </div>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<form class="contact-form"><p class="form-note" id="contact-help">This form opens a draft in your email application. Review and send it there, or use the email link above.</p>
+<div class="form-group"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+<div class="form-group"><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div class="form-group"><label for="subject">Subject</label><input id="subject" name="subject" type="text" required></div>
+<div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+<button class="submit-btn" type="submit" aria-describedby="contact-help">Open email draft</button><p class="form-status" role="status" aria-live="polite"></p>
+<noscript><p>JavaScript is unavailable. Please use <a href="mailto:ogegeedafe123@gmail.com">the email link</a> to contact me.</p></noscript></form></div></div></section>
+</main><footer class="footer"><p>© <span id="copyright-year">2026</span> <span class="footer-highlight">Edafe Ogege</span></p><p>Built with HTML, CSS, and JavaScript.</p></footer>
+<dialog id="eyefoundyou-project" class="modal" aria-labelledby="eyefoundyou-title"><div class="modal-content">
+      <button class="close" type="button" data-close aria-label="Close EyeFoundYou details">×</button>
+      <h2 id="eyefoundyou-title">EyeFoundYou</h2>
+<p class="modal-meta">Solo full-stack project · Live at eyefoundyou.com</p>
+<p>I built EyeFoundYou to help people recover lost belongings. Finders can post items, owners can submit claims, and an approved claim opens a private conversation to arrange the return.</p>
+<div class="project-links"><a href="https://www.eyefoundyou.com/" class="live-link" target="_blank" rel="noopener noreferrer">Visit EyeFoundYou</a><a href="https://acrobat.adobe.com/id/urn:aaid:sc:EU:c5db16ad-8771-4254-8c38-0ea59d0cb38e" class="secondary-link" target="_blank" rel="noopener noreferrer">Read the engineering case study (PDF)</a></div>
+<div class="modal-gallery"><figure><img src="portfolio-images/eyefoundyou-home.png" alt="EyeFoundYou browse page" loading="lazy" decoding="async"><figcaption>Browse lost and found items</figcaption></figure><figure><img src="portfolio-images/eyefoundyou-claim.png" alt="EyeFoundYou ownership claim form" loading="lazy" decoding="async"><figcaption>Submit identifying details and supporting evidence</figcaption></figure><figure><img src="portfolio-images/eyefoundyou-chat.png" alt="Private EyeFoundYou conversation" loading="lazy" decoding="async"><figcaption>Coordinate a return after claim approval</figcaption></figure><figure><img src="portfolio-images/eyefoundyou-dashboard.png" alt="EyeFoundYou account dashboard" loading="lazy" decoding="async"><figcaption>Track posts, claims, and returns</figcaption></figure></div>
+<h3>What I owned</h3><p>Frontend, API, PostgreSQL schema, authentication, image uploads, deployment, and ongoing production debugging.</p>
+<h3>Engineering decisions</h3><ul>
+<li><strong>Keep claim approval consistent.</strong> SQL transactions apply related claim, item, and chat updates together. CHECK and composite UNIQUE constraints enforce rules at the database boundary.</li>
+<li><strong>Preserve return history.</strong> Soft deletion hides removed posts while retaining associated claims and ratings.</li>
+<li><strong>Close the return loop.</strong> A “Mark as Returned” action and mutual ratings give the claim-and-chat workflow an explicit end state.</li>
+<li><strong>Recover from rendering failures.</strong> I traced a blank-screen incident to an API response-shape mismatch, corrected the consuming components, and added an error-boundary fallback.</li>
+<li><strong>Handle evidence in context.</strong> Photo requirements depend on the posting or claim scenario. Ownership claims collect identifying details and supporting evidence for the finder to review; someone reporting a lost item may not have an existing photo.</li>
+<li><strong>Operate the deployed application.</strong> I configured the domain and DNS, automated deployments on Vercel and Railway, and diagnosed application and nameserver issues.</li></ul>
+<h3>Technology</h3><p>React, Vite, Tailwind CSS, Node.js, Express, PostgreSQL, JWT, Google OAuth, Multer, Cloudinary, Resend, Google Maps/Places, Vercel, and Railway.</p>
+<p class="detail-note">The PDF documents an earlier development snapshot. This project summary reflects the scenario-dependent evidence requirements discussed above.</p>
+</div></dialog><dialog id="basecase-project" class="modal" aria-labelledby="basecase-title"><div class="modal-content">
+      <button class="close" type="button" data-close aria-label="Close baseCase details">×</button>
+      <h2 id="basecase-title">baseCase</h2>
+<p class="modal-meta">Database contributor &amp; GitHub maintainer · Team of six · Fall 2026</p>
+<p>baseCase helps SFSU students find a peer tutor by course, view available times, request sessions, and send messages. Our team built it in CSC 648–848 Software Engineering, from requirements through a deployed and tested release.</p>
+<p class="project-status"><strong>Project status:</strong> Completed class project; the deployment has been shut down and the project is not actively maintained. It is not an official SFSU service. The repository includes local setup instructions.</p>
+<div class="project-links"><a href="https://github.com/baseCaseGroup/baseCase" class="secondary-link" target="_blank" rel="noopener noreferrer">View repository and setup guide</a></div>
+<div class="modal-gallery"><figure><img src="portfolio-images/basecase-home.png" alt="baseCase tutor search home page" loading="lazy" decoding="async"><figcaption>Course-based peer tutoring for SFSU students</figcaption></figure></div>
+<h3>My contributions</h3><ul>
+<li><strong>Database design and documentation.</strong> Owned MySQL 8 schema work, recorded migrations, managed database users and privileges, and documented the 17-table schema in a Workbench ERD.</li>
+<li><strong>Database verification.</strong> Extended smoke checks for administrator-hidden tutor profiles, covering flags, defaults, constraints, and hidden/visible conflicts with 16 automated tests.</li>
+<li><strong>Safer migrations.</strong> Restricted a development-only repair to the intended schema and added rollback/error handling to protect production data.</li>
+<li><strong>GitHub maintenance.</strong> Organized branches, reviewed and merged pull requests, checked commit conventions, and tested changes before integrating milestone work.</li>
+<li><strong>Repository cleanup.</strong> Removed 94 merged remote branches while preserving protected branches and open-PR dependencies; enabled automatic deletion of merged PR branches.</li>
+<li><strong>Team support.</strong> Helped teammates run MySQL locally, coordinated table/model changes with the backend lead, and worked with the cloud lead on the EC2 database environment and backups.</li></ul>
+<h3>Data model</h3><p>The schema connects students and tutors with course catalogs, availability slots, appointments, messages, ratings, and administrative records.</p>
+<figure class="erd-figure"><a href="portfolio-images/basecase-erd.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size baseCase database ERD in a new tab"><img src="portfolio-images/basecase-erd.webp" alt="MySQL Workbench ERD for baseCase showing the relationships among 17 tables" loading="lazy"></a><figcaption>MySQL Workbench ERD. <a href="portfolio-images/basecase-erd.webp" target="_blank" rel="noopener noreferrer">Open full-size diagram</a>.</figcaption></figure>
+<h3>Team technology</h3><p>Python, Flask, MySQL 8, PyMySQL, Jinja2, Tailwind CSS, Gunicorn, Nginx, Ubuntu, and AWS EC2. My primary ownership was the database and GitHub workflow.</p>
+</div></dialog><dialog id="language-project" class="modal" aria-labelledby="language-title"><div class="modal-content">
+      <button class="close" type="button" data-close aria-label="Close Language Notes details">×</button>
+      <h2 id="language-title">Language Notes</h2>
+<p>I started this project while learning Japanese. I wanted a way to find and organize vocabulary I had already encountered instead of repeatedly searching through lessons.</p>
+<h3>What it does</h3><ul><li>Organizes vocabulary across 15+ languages and 17 predefined categories.</li><li>Uses rule-based matching with manual category selection when needed.</li><li>Supports creating, editing, deleting, and filtering entries.</li><li>Saves entries in browser LocalStorage, with import/export for backup and transfer between browsers.</li></ul>
+<h3>What I learned</h3><p>Modeling nested application data, implementing CRUD operations, and building a small tool around a personal learning habit.</p>
+<h3>What I want to improve</h3><p>This is a project I want to revisit and develop further. Improvements will build on the vocabulary organization and categorization workflow.</p>
+<p><strong>Technology:</strong> JavaScript, HTML, CSS, LocalStorage, and object-oriented programming.</p>
+<a href="https://ed-will20.github.io/LanguageCategoryNote/" class="secondary-link" target="_blank" rel="noopener noreferrer">Try Language Notes</a></div></dialog><dialog id="photo-project" class="modal" aria-labelledby="photo-title"><div class="modal-content">
+      <button class="close" type="button" data-close aria-label="Close PhotoGallery details">×</button>
+      <h2 id="photo-title">PhotoGallery</h2>
+<p>A photography gallery that combines a personal interest with practice building a Firebase-backed web application.</p>
+<h3>Features and implementation</h3><ul><li>Google sign-in through Firebase Authentication.</li><li>Photo uploads and storage through Firebase Storage.</li><li>Photo and album data in Firestore, with per-user data organization.</li><li>Photo organization and management in a responsive JavaScript interface.</li></ul>
+<p><strong>Technology:</strong> JavaScript, HTML, CSS, Firebase Authentication, Firestore, and Firebase Storage.</p>
+<a href="https://ed-will20.github.io/Photography_Gallery/" class="secondary-link" target="_blank" rel="noopener noreferrer">View PhotoGallery</a></div></dialog><dialog id="game-project" class="modal" aria-labelledby="game-title"><div class="modal-content">
+      <button class="close" type="button" data-close aria-label="Close Hand Under Ball details">×</button>
+      <h2 id="game-title">Hand Under Ball</h2>
+<p>A browser game I built to explore how physics and interaction can work together in JavaScript.</p>
+<ul><li>Ball motion with gravity, bouncing, and collision detection.</li><li>Increasing difficulty and power-ups, including slow motion.</li><li>Mouse, touch, and keyboard controls.</li><li>A local leaderboard stored in the browser.</li></ul>
+<p><strong>Technology:</strong> JavaScript, HTML5 Canvas, CSS, and LocalStorage.</p>
+<a href="https://ed-will20.github.io/Game_UnderTheBall/" class="secondary-link" target="_blank" rel="noopener noreferrer">Play Hand Under Ball</a></div></dialog><dialog id="writing-project" class="modal" aria-labelledby="writing-title"><div class="modal-content">
+      <button class="close" type="button" data-close aria-label="Close Writing and photography details">×</button>
+      <h2 id="writing-title">Writing and photography</h2>
+<p>Outside software, I enjoy photography and writing about personal experiences, observations, and the things that matter to me.</p>
+<p>Some of my writing includes “Wait For Your Season,” “I Have No Enemies,” and “With Every Picture, There is Always a Story.”</p>
+<a href="https://medium.com/@ogegeedafe123" class="secondary-link" target="_blank" rel="noopener noreferrer">Read my writing on Medium</a></div></dialog></body></html>

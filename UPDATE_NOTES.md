@@ -17,6 +17,9 @@ Keep your existing README and any other repository files. This note is named `UP
 ## Main changes
 
 - Project-first section order; clear graduation date and internship focus.
+- Restored personal motivation and selected engineering detail throughout the project views.
+- Kept the home-page resume button and replaced the large lower panel with a small Contact link.
+- Added concrete examples of Claude and ChatGPT use in an AI-assisted development section.
 - Updated resume URL in both resume buttons.
 - Added baseCase, its retired-deployment status, personal contributions, and full-size ERD.
 - Preserved Language Notes, PhotoGallery, the browser game, writing, and personal interests.

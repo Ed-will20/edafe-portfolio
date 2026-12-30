@@ -1407,6 +1407,16 @@ section[id] { scroll-margin-top: 6rem; }
 .skill-category { min-width: 0; padding: 1.5rem; }
 .skill-category h3 { font-size: .95rem; line-height: 1.5; margin-bottom: 1rem; text-transform: none; letter-spacing: .02em; }
 .skill-tag { font-size: .8rem; white-space: normal; }
+.ai-workflow { margin-top: 2rem; padding: 1.7rem; border: 1px solid var(--border-accent); border-radius: 15px; background: var(--bg-panel); }
+.ai-workflow h3 { color: var(--accent); font-size: 1.15rem; margin-bottom: .7rem; }
+.ai-workflow > p { color: var(--text-muted); font-size: .95rem; line-height: 1.8; }
+.ai-examples { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.7rem; margin: 1.4rem 0; }
+.ai-examples h4 { color: var(--accent-soft); font-size: .95rem; line-height: 1.6; margin-bottom: .5rem; }
+.ai-examples p { color: var(--text-muted); font-size: .9rem; line-height: 1.8; }
+.ai-workflow .ai-approach { padding-top: 1rem; border-top: 1px solid var(--border-accent); font-size: .9rem; }
+.ai-approach strong { color: var(--text); }
+.contact-info .contact-resume { font-size: .9rem; }
+.modal code { font-family: 'Fira Code',monospace; font-size: .85em; color: var(--accent-soft); overflow-wrap: anywhere; }
 .contact-info p, .form-note { color: var(--text-muted); line-height: 1.8; }
 .form-note { font-size: .88rem; margin-bottom: 1.3rem; }
 .form-status { color: var(--accent-soft); font-size: .88rem; line-height: 1.7; margin-top: .8rem; }
@@ -1440,6 +1450,7 @@ dialog .close { position: sticky; top: .5rem; right: auto; margin: -1rem -1rem -
 }
 @media (max-width: 900px) {
  .skills-grid { grid-template-columns: 1fr; }
+ .ai-examples { grid-template-columns: 1fr; gap: 1rem; }
  .project-card.featured { grid-template-columns: 1fr; }
  .featured .project-image { min-height: 280px; }
  .about-content { grid-template-columns: 1fr; }
